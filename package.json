@@ -1,0 +1,30 @@
+{
+  "name": "legalizacion-descuentos",
+  "version": "1.0.0",
+  "description": "Sistema automatizado de legalización y seguimiento de descuentos estudiantiles - Universidad Católica Luis Amigó",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "watch": "node src/index.js --watch",
+    "process-all": "node src/index.js --all",
+    "test": "node src/index.js --test"
+  },
+  "keywords": [
+    "google-forms",
+    "google-drive",
+    "google-sheets",
+    "automation",
+    "university"
+  ],
+  "author": "Universidad Católica Luis Amigó",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^140.0.0",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
